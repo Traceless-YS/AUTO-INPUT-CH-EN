@@ -40,7 +40,7 @@
   <p>当前暂时只支持 Windows,计划未来支持linux.由于mac开发者的限制,因此暂时没有支持mac的计划</p>
 
   <h3>关于更新</h3>
-  <p>目前正在准备秋招项目，等秋招结束后，将进行重构并支持更丰富的功能。</p>
+  <p>这是我做测试用的，来测试代码合并相关问题</p>
 </description>
     ]]></description>
     <depends>com.intellij.modules.platform</depends>
